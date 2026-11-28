@@ -46,12 +46,17 @@ Juego de acción por oleadas en pixel art y fantasía oscura, hecho desde cero. 
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center">
+<td width="33%" valign="top" align="center">
+<a href="https://jdmahecha1.github.io/ultimo-bus/"><img src="assets/ultimo-bus.gif" width="100%" alt="El bus de la ruta 14 llega bajo la lluvia a la plaza de mercado"/></a>
+<br/><b><a href="https://jdmahecha1.github.io/ultimo-bus/">Último Bus</a></b><br/>
+<sub>La última noche de un conductor de bus bajo la lluvia. Siete pasajeros, decisiones y cuatro finales. Arte y sonido hechos en código.</sub>
+</td>
+<td width="33%" valign="top" align="center">
 <a href="https://jdmahecha1.github.io/parques/"><img src="assets/parques.gif" width="100%" alt="Partida de parqués entre cuatro bots"/></a>
 <br/><b><a href="https://jdmahecha1.github.io/parques/">Parqués online</a></b><br/>
 <sub>El juego de mesa colombiano contra bots o en línea con amigos. Un motor de reglas puro arbitra cliente y servidor.</sub>
 </td>
-<td width="50%" valign="top" align="center">
+<td width="33%" valign="top" align="center">
 <a href="https://jdmahecha1.github.io/cronicas/"><img src="assets/cronicas.gif" width="100%" alt="Marcando el progreso en Crónicas y viendo la línea de tiempo sin spoilers"/></a>
 <br/><b><a href="https://jdmahecha1.github.io/cronicas/">Crónicas</a></b><br/>
 <sub>La historia de 6 sagas de videojuegos sin spoilers: marcas hasta dónde jugaste y el resto queda en la niebla.</sub>
@@ -75,6 +80,7 @@ Estudiante universitario de **Ingeniería de Sistemas** y aprendiz del **SENA** 
 
 ### En qué ando ahora
 
+- Acabo de publicar **Último Bus**, un juego narrativo corto sobre la última vuelta de un conductor de bus, con voces, música y arte generados en código.
 - Puliendo **Umbral**: equilibrio de la dificultad y mejoras nuevas, ahora con un amigo que se suma como colaborador del repo.
 - Avanzando en la formación de **ADSO** en el SENA.
 - Buscando **prácticas o proyectos freelance** donde aportar con TypeScript, Python y Supabase.
@@ -86,6 +92,7 @@ Estudiante universitario de **Ingeniería de Sistemas** y aprendiz del **SENA** 
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | [**Umbral**](https://github.com/jdmahecha1/umbral) · [▶ jugar](https://jdmahecha1.github.io/umbral/) | Juego de acción por oleadas en pixel art: sobrevive la noche en un bosque maldito con un farol que se apaga. Armas, mercader, progreso entre partidas y controles para PC y celular. Arte generado en código y esquiva al estilo roguelite. | `Phaser 4` `TypeScript` `Vite` `Web Audio` `Vitest` `Playwright` |
+| [**Último Bus**](https://github.com/jdmahecha1/ultimo-bus) · [▶ jugar](https://jdmahecha1.github.io/ultimo-bus/) | Juego narrativo corto: la última noche de don Efraín manejando la ruta 14 bajo la lluvia. Siete pasajeros, decisiones con reloj y cuatro finales. Arte, voces y música generados en código; pruebas que recorren todos los caminos de la historia y juegan la noche completa antes de publicar. | `Phaser 4` `TypeScript` `Web Audio` `Vitest` `Playwright` |
 | [**Arcos**](https://github.com/jdmahecha1/arcos) · [▶ explorar](https://jdmahecha1.github.io/arcos/) | La historia de 5 animes (Kimetsu no Yaiba, Attack on Titan, Jujutsu Kaisen…) sin spoilers: marcas el último arco que viste y lo demás queda oculto, incluso lo que solo está en el manga. Línea de tiempo, personajes y mapa de relaciones, con modo oscuro. | `Astro` `React` `TypeScript` `Zod` `d3-force` `Pagefind` |
 | [**Crónicas**](https://github.com/jdmahecha1/cronicas) · [▶ explorar](https://jdmahecha1.github.io/cronicas/) | La historia de 6 sagas de videojuegos (Zelda, The Witcher, Red Dead…) sin spoilers: marcas hasta qué capítulo jugaste y el escudo oculta todo lo posterior. Línea de tiempo, personajes y mapa de relaciones; búsqueda estática, CSP con hashes y pruebas en navegador real. | `Astro` `React` `TypeScript` `Zod` `d3-force` `Playwright` |
 | [**Parqués online**](https://github.com/jdmahecha1/parques) · [▶ jugar](https://jdmahecha1.github.io/parques/) | El parqués colombiano en el navegador: contra bots o en línea con código de sala. Un solo motor de reglas puro arbitra el cliente y el servidor; los dados se tiran en el servidor y la base de datos queda cerrada al público. ~350 pruebas. | `React` `TypeScript` `Supabase Edge Functions` `Realtime` `fast-check` |
