@@ -19,26 +19,24 @@
 
 ---
 
-## Lo más nuevo: Umbral
+## Lo más nuevo: La 80
 
 <div align="center">
 
-<a href="https://jdmahecha1.github.io/umbral/"><img src="assets/umbral.gif" width="640" alt="Umbral: el cazador con su farol enfrenta una horda en el bosque oscuro"/></a>
+<a href="https://jdmahecha1.github.io/la-80/"><img src="assets/la-80.gif" width="640" alt="La 80: saliendo de noche de la tienda de la bomba hacia los surtidores, donde está parqueado un camión de leche"/></a>
 
-**Aguanta la noche. El farol no durará.**
+**No le abra la reja a nadie después de la una.**
 
-<a href="https://jdmahecha1.github.io/umbral/"><img src="https://img.shields.io/badge/%E2%96%B6%20Jugar%20gratis-en%20el%20navegador-f2b544?style=for-the-badge&labelColor=0d1117" alt="Jugar Umbral"/></a> <a href="https://github.com/jdmahecha1/umbral"><img src="https://img.shields.io/badge/C%C3%B3digo-jdmahecha1%2Fumbral-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código de Umbral"/></a>
+<a href="https://jdmahecha1.github.io/la-80/"><img src="https://img.shields.io/badge/%E2%96%B6%20Jugar%20gratis-en%20el%20navegador-e8d27a?style=for-the-badge&labelColor=0d1117" alt="Jugar La 80"/></a> <a href="https://github.com/jdmahecha1/la-80"><img src="https://img.shields.io/badge/C%C3%B3digo-jdmahecha1%2Fla--80-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código de La 80"/></a>
 
 </div>
 
-Juego de acción por oleadas en pixel art y fantasía oscura, hecho desde cero. Eres un cazador con un farol cuyo aceite se agota, en un bosque maldito durante 10 minutos de noche.
+Terror corto en primera persona, en 3D y en el navegador. Es tu primera noche cubriendo el turno de tu papá en una bomba de gasolina del kilómetro 80 de una carretera de montaña. Él te dejó un cuaderno con cuatro reglas, y por esa vía anda un carro blanco sin placas.
 
-- **Ataque manual** con el clic, hacia donde apuntas, o **ataque automático** si lo prefieres. Funciona en PC y en el celular (joystick táctil).
-- **5 personajes, 5 armas hasta nivel 8, 9 mejoras pasivas** y **8 tipos de enemigos**, con un minijefe y un jefe final.
-- **El mercader** aparece en treguas para vender reliquias con las monedas que sueltan los enemigos.
-- **El Altar**: progreso entre partidas con las brasas que ganas.
-- **Todo el arte está hecho en código**: sprites definidos píxel a píxel en TypeScript, sin archivos de imagen. La música y algunos efectos son grabaciones libres (CC0) y el resto del sonido se sintetiza con Web Audio.
-- Lógica pura con pruebas unitarias, pruebas de punta a punta en escritorio y celular, y un bot que juega solo para equilibrar la dificultad. CI/CD con GitHub Actions.
+- **La historia avanza con lo que haces en el mundo:** atender en el surtidor, bajar la reja, prender la planta en el apagón. Lo que decides con cada visitante cambia el final, y hay cuatro.
+- **Todo se genera en código:** la bomba, los carros y las personas con geometría de Three.js; las texturas pintadas en canvas; el sonido, las voces y el latido con Web Audio.
+- **Un filtro propio de consola vieja** escrito en GLSL: baja resolución, pocos colores con tramado, grano, viñeta y el temblor de los vértices.
+- La historia es un grafo con pruebas que recorren miles de noches al azar, y las pruebas de punta a punta juegan la noche completa antes de publicar.
 
 ---
 
@@ -46,17 +44,24 @@ Juego de acción por oleadas en pixel art y fantasía oscura, hecho desde cero. 
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
+<a href="https://jdmahecha1.github.io/umbral/"><img src="assets/umbral.gif" width="100%" alt="Umbral: el cazador con su farol enfrenta una horda en el bosque oscuro"/></a>
+<br/><b><a href="https://jdmahecha1.github.io/umbral/">Umbral</a></b><br/>
+<sub>Acción por oleadas en pixel art: aguanta la noche en un bosque maldito con un farol que se apaga. Hecho entre dos, con pull requests y CI.</sub>
+</td>
+<td width="50%" valign="top" align="center">
 <a href="https://jdmahecha1.github.io/ultimo-bus/"><img src="assets/ultimo-bus.gif" width="100%" alt="El bus de la ruta 14 llega bajo la lluvia a la plaza de mercado"/></a>
 <br/><b><a href="https://jdmahecha1.github.io/ultimo-bus/">Último Bus</a></b><br/>
 <sub>La última noche de un conductor de bus bajo la lluvia. Siete pasajeros, decisiones y cuatro finales. Arte y sonido hechos en código.</sub>
 </td>
-<td width="33%" valign="top" align="center">
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
 <a href="https://jdmahecha1.github.io/parques/"><img src="assets/parques.gif" width="100%" alt="Partida de parqués entre cuatro bots"/></a>
 <br/><b><a href="https://jdmahecha1.github.io/parques/">Parqués online</a></b><br/>
 <sub>El juego de mesa colombiano contra bots o en línea con amigos. Un motor de reglas puro arbitra cliente y servidor.</sub>
 </td>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 <a href="https://jdmahecha1.github.io/cronicas/"><img src="assets/cronicas.gif" width="100%" alt="Marcando el progreso en Crónicas y viendo la línea de tiempo sin spoilers"/></a>
 <br/><b><a href="https://jdmahecha1.github.io/cronicas/">Crónicas</a></b><br/>
 <sub>La historia de 6 sagas de videojuegos sin spoilers: marcas hasta dónde jugaste y el resto queda en la niebla.</sub>
@@ -80,7 +85,7 @@ Estudiante universitario de **Ingeniería de Sistemas** y aprendiz del **SENA** 
 
 ### En qué ando ahora
 
-- Acabo de publicar **Último Bus**, un juego narrativo corto sobre la última vuelta de un conductor de bus, con voces, música y arte generados en código.
+- Acabo de publicar **La 80**, terror en primera persona en 3D con Three.js y un filtro propio de consola vieja, ahora con un amigo como colaborador del repo.
 - Puliendo **Umbral**: equilibrio de la dificultad y mejoras nuevas, ahora con un amigo que se suma como colaborador del repo.
 - Avanzando en la formación de **ADSO** en el SENA.
 - Buscando **prácticas o proyectos freelance** donde aportar con TypeScript, Python y Supabase.
@@ -91,6 +96,7 @@ Estudiante universitario de **Ingeniería de Sistemas** y aprendiz del **SENA** 
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| [**La 80**](https://github.com/jdmahecha1/la-80) · [▶ jugar](https://jdmahecha1.github.io/la-80/) | Terror corto en primera persona en una bomba de gasolina de carretera: un cuaderno de reglas, visitantes que no son lo que parecen y cuatro finales. Mundo 3D, sonido y voces generados en código, con un filtro de consola vieja escrito en GLSL. Pruebas que recorren la historia y juegan la noche completa. | `Three.js` `TypeScript` `GLSL` `Web Audio` `Vitest` `Playwright` |
 | [**Umbral**](https://github.com/jdmahecha1/umbral) · [▶ jugar](https://jdmahecha1.github.io/umbral/) | Juego de acción por oleadas en pixel art: sobrevive la noche en un bosque maldito con un farol que se apaga. Armas, mercader, progreso entre partidas y controles para PC y celular. Arte generado en código y esquiva al estilo roguelite. | `Phaser 4` `TypeScript` `Vite` `Web Audio` `Vitest` `Playwright` |
 | [**Último Bus**](https://github.com/jdmahecha1/ultimo-bus) · [▶ jugar](https://jdmahecha1.github.io/ultimo-bus/) | Juego narrativo corto: la última noche de don Efraín manejando la ruta 14 bajo la lluvia. Siete pasajeros, decisiones con reloj y cuatro finales. Arte, voces y música generados en código; pruebas que recorren todos los caminos de la historia y juegan la noche completa antes de publicar. | `Phaser 4` `TypeScript` `Web Audio` `Vitest` `Playwright` |
 | [**Arcos**](https://github.com/jdmahecha1/arcos) · [▶ explorar](https://jdmahecha1.github.io/arcos/) | La historia de 5 animes (Kimetsu no Yaiba, Attack on Titan, Jujutsu Kaisen…) sin spoilers: marcas el último arco que viste y lo demás queda oculto, incluso lo que solo está en el manga. Línea de tiempo, personajes y mapa de relaciones, con modo oscuro. | `Astro` `React` `TypeScript` `Zod` `d3-force` `Pagefind` |
