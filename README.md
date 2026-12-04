@@ -85,7 +85,8 @@ Estudiante universitario de **Ingeniería de Sistemas** y aprendiz del **SENA** 
 
 ### En qué ando ahora
 
-- Acabo de publicar **La 80**, terror en primera persona en 3D con Three.js y un filtro propio de consola vieja, ahora con un amigo como colaborador del repo.
+- Acabo de publicar **Fiado**, una app web para que las tiendas de barrio lleven el fiado en el celular, sin internet y sin servidor.
+- También publiqué **La 80**, terror en primera persona en 3D con Three.js y un filtro propio de consola vieja, ahora con un amigo como colaborador del repo.
 - Puliendo **Umbral**: equilibrio de la dificultad y mejoras nuevas, ahora con un amigo que se suma como colaborador del repo.
 - Avanzando en la formación de **ADSO** en el SENA.
 - Buscando **prácticas o proyectos freelance** donde aportar con TypeScript, Python y Supabase.
@@ -96,6 +97,7 @@ Estudiante universitario de **Ingeniería de Sistemas** y aprendiz del **SENA** 
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| [**Fiado**](https://github.com/jdmahecha1/fiado) · [▶ abrir](https://jdmahecha1.github.io/fiado/) | El cuaderno de fiados de la tienda de barrio en el celular: quién debe, cuánto y desde cuándo, con un recordatorio por WhatsApp que respeta el trato («Hola, Doña Marta»). Se instala como app (PWA), funciona sin internet y los datos no salen del teléfono. Entiende «20 mil» o «1,5 millones», y valida los respaldos antes de cargarlos. | `React` `TypeScript` `IndexedDB` `PWA` `Vitest` `fast-check` `Playwright` |
 | [**La 80**](https://github.com/jdmahecha1/la-80) · [▶ jugar](https://jdmahecha1.github.io/la-80/) | Terror corto en primera persona en una bomba de gasolina de carretera: un cuaderno de reglas, visitantes que no son lo que parecen y cuatro finales. Mundo 3D, sonido y voces generados en código, con un filtro de consola vieja escrito en GLSL. Pruebas que recorren la historia y juegan la noche completa. | `Three.js` `TypeScript` `GLSL` `Web Audio` `Vitest` `Playwright` |
 | [**Umbral**](https://github.com/jdmahecha1/umbral) · [▶ jugar](https://jdmahecha1.github.io/umbral/) | Juego de acción por oleadas en pixel art: sobrevive la noche en un bosque maldito con un farol que se apaga. Armas, mercader, progreso entre partidas y controles para PC y celular. Arte generado en código y esquiva al estilo roguelite. | `Phaser 4` `TypeScript` `Vite` `Web Audio` `Vitest` `Playwright` |
 | [**Último Bus**](https://github.com/jdmahecha1/ultimo-bus) · [▶ jugar](https://jdmahecha1.github.io/ultimo-bus/) | Juego narrativo corto: la última noche de don Efraín manejando la ruta 14 bajo la lluvia. Siete pasajeros, decisiones con reloj y cuatro finales. Arte, voces y música generados en código; pruebas que recorren todos los caminos de la historia y juegan la noche completa antes de publicar. | `Phaser 4` `TypeScript` `Web Audio` `Vitest` `Playwright` |
