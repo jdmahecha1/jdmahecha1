@@ -4,21 +4,21 @@
 </picture>
 
 <p>
-  <a href="https://jdmahecha1.github.io"><img src="https://img.shields.io/badge/Portafolio-jdmahecha1.github.io-0a0a0b?style=for-the-badge&logo=astro&logoColor=white" alt="Portafolio"/></a>
-  <a href="https://toriikarii.itch.io"><img src="https://img.shields.io/badge/itch.io-toriikarii-0a0a0b?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io"/></a>
-  <a href="https://www.linkedin.com/in/juan-mahecha-4b4b80306"><img src="https://img.shields.io/badge/LinkedIn-Juan%20Mahecha-0a0a0b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:dm901919@gmail.com"><img src="https://img.shields.io/badge/Correo-dm901919%40gmail.com-0a0a0b?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/></a>
+  <a href="https://jdmahecha1.github.io"><img src="https://img.shields.io/badge/Portafolio-jdmahecha1.github.io-0a0a0b?style=for-the-badge&labelColor=1c1c1f&logo=astro&logoColor=white" alt="Portafolio"/></a>
+  <a href="https://toriikarii.itch.io"><img src="https://img.shields.io/badge/itch.io-toriikarii-0a0a0b?style=for-the-badge&labelColor=1c1c1f&logo=itchdotio&logoColor=white" alt="itch.io"/></a>
+  <a href="https://www.linkedin.com/in/juan-mahecha-4b4b80306"><img src="https://img.shields.io/badge/LinkedIn-Juan%20Mahecha-0a0a0b?style=for-the-badge&labelColor=1c1c1f&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:dm901919@gmail.com"><img src="https://img.shields.io/badge/Correo-dm901919%40gmail.com-0a0a0b?style=for-the-badge&labelColor=1c1c1f&logo=gmail&logoColor=white" alt="Correo"/></a>
 </p>
 
 ### Tecnologías
 
-| | |
-|---|---|
-| **Lenguajes** | <img src="https://skillicons.dev/icons?i=ts,js,py,php&theme=dark" height="40" alt="TypeScript, JavaScript, Python, PHP"/> &nbsp;GDScript, SQL |
-| **Juegos y 3D** | <img src="https://skillicons.dev/icons?i=godot,threejs&theme=dark" height="40" alt="Godot, Three.js"/> &nbsp;Phaser, GLSL, Web Audio |
-| **Web** | <img src="https://skillicons.dev/icons?i=react,nextjs,astro,vite,tailwind,html,css&theme=dark" height="40" alt="React, Next.js, Astro, Vite, Tailwind, HTML, CSS"/> |
-| **Datos y servidor** | <img src="https://skillicons.dev/icons?i=supabase,postgres,deno,nodejs,mysql&theme=dark" height="40" alt="Supabase, PostgreSQL, Deno, Node.js, MySQL"/> |
-| **Pruebas y despliegue** | <img src="https://skillicons.dev/icons?i=vitest,playwright,githubactions,docker,vercel,git&theme=dark" height="40" alt="Vitest, Playwright, GitHub Actions, Docker, Vercel, Git"/> &nbsp;pytest, GUT |
+<table>
+<tr><td width="190"><b>Lenguajes</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,py,php&theme=dark" height="40" alt="TypeScript, JavaScript, Python, PHP"/><br/><sub>TypeScript, JavaScript, Python, PHP, GDScript y SQL</sub></td></tr>
+<tr><td><b>Juegos y 3D</b></td><td><img src="https://skillicons.dev/icons?i=godot,threejs&theme=dark" height="40" alt="Godot, Three.js"/><br/><sub>Godot 4, Three.js, Phaser, shaders en GLSL y Web Audio</sub></td></tr>
+<tr><td><b>Web</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,astro,vite,tailwind,html,css&theme=dark" height="40" alt="React, Next.js, Astro, Vite, Tailwind, HTML, CSS"/><br/><sub>React, Next.js, Astro, Vite y Tailwind</sub></td></tr>
+<tr><td><b>Datos y servidor</b></td><td><img src="https://skillicons.dev/icons?i=supabase,postgres,deno,nodejs,mysql&theme=dark" height="40" alt="Supabase, PostgreSQL, Deno, Node.js, MySQL"/><br/><sub>Supabase, PostgreSQL con Row Level Security, Edge Functions en Deno, Node.js y MySQL</sub></td></tr>
+<tr><td><b>Pruebas y despliegue</b></td><td><img src="https://skillicons.dev/icons?i=vitest,githubactions,docker,vercel,git&theme=dark" height="40" alt="Vitest, GitHub Actions, Docker, Vercel, Git"/><br/><sub>Vitest, Playwright, pytest, GUT, GitHub Actions, Docker y Vercel</sub></td></tr>
+</table>
 
 ### Trabajo destacado
 
