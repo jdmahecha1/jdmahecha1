@@ -1,12 +1,26 @@
-## Juan Diego Mahecha
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/encabezado-claro.svg"/>
+  <img src="assets/encabezado-oscuro.svg" width="100%" alt="Juan Diego Mahecha. Apps web y videojuegos, de la base de datos al último sonido."/>
+</picture>
 
-Hago apps web y videojuegos, de la base de datos al último sonido.
+<p>
+  <a href="https://jdmahecha1.github.io"><img src="https://img.shields.io/badge/Portafolio-jdmahecha1.github.io-0a0a0b?style=for-the-badge&logo=astro&logoColor=white" alt="Portafolio"/></a>
+  <a href="https://toriikarii.itch.io"><img src="https://img.shields.io/badge/itch.io-toriikarii-0a0a0b?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io"/></a>
+  <a href="https://www.linkedin.com/in/juan-mahecha-4b4b80306"><img src="https://img.shields.io/badge/LinkedIn-Juan%20Mahecha-0a0a0b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:dm901919@gmail.com"><img src="https://img.shields.io/badge/Correo-dm901919%40gmail.com-0a0a0b?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/></a>
+</p>
 
-Estudiante universitario de Ingeniería de Sistemas y aprendiz del SENA en Análisis y Desarrollo de Software. Busco prácticas y proyectos en remoto.
+### Tecnologías
 
-[Portafolio](https://jdmahecha1.github.io) · [LinkedIn](https://www.linkedin.com/in/juan-mahecha-4b4b80306) · [dm901919@gmail.com](mailto:dm901919@gmail.com)
+| | |
+|---|---|
+| **Lenguajes** | <img src="https://skillicons.dev/icons?i=ts,js,py,php&theme=dark" height="40" alt="TypeScript, JavaScript, Python, PHP"/> &nbsp;GDScript, SQL |
+| **Juegos y 3D** | <img src="https://skillicons.dev/icons?i=godot,threejs&theme=dark" height="40" alt="Godot, Three.js"/> &nbsp;Phaser, GLSL, Web Audio |
+| **Web** | <img src="https://skillicons.dev/icons?i=react,nextjs,astro,vite,tailwind,html,css&theme=dark" height="40" alt="React, Next.js, Astro, Vite, Tailwind, HTML, CSS"/> |
+| **Datos y servidor** | <img src="https://skillicons.dev/icons?i=supabase,postgres,deno,nodejs,mysql&theme=dark" height="40" alt="Supabase, PostgreSQL, Deno, Node.js, MySQL"/> |
+| **Pruebas y despliegue** | <img src="https://skillicons.dev/icons?i=vitest,playwright,githubactions,docker,vercel,git&theme=dark" height="40" alt="Vitest, Playwright, GitHub Actions, Docker, Vercel, Git"/> &nbsp;pytest, GUT |
 
-<br/>
+### Trabajo destacado
 
 <table>
 <tr>
@@ -70,7 +84,3 @@ Estudiante universitario de Ingeniería de Sistemas y aprendiz del SENA en Anál
 - **La base de datos se defiende sola.** Row Level Security probada, restricciones que impiden reservas dobles y un servidor que valida cada jugada.
 - **Pensado para equipos modestos.** Mis juegos apuntan a correr bien en un portátil de 8 GB de RAM.
 - **Arte y sonido propios.** Cuando un proyecto lo pide, el arte, la música y los efectos se generan en código o se graban y se editan a mano.
-
-### Herramientas
-
-TypeScript, Python, GDScript, SQL · React, Next.js, Astro · Godot, Three.js, Phaser · Supabase, PostgreSQL · Vitest, Playwright, pytest · GitHub Actions, Docker

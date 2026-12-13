@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Juan Diego Mahecha. Apps web y videojuegos, de la base de datos al último sonido.">
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="#0a0a0b" stroke="#2a2a2e"/>
+  <g transform="translate(64 70)">
+    <rect width="160" height="160" rx="34" fill="none" stroke="#2a2a2e" stroke-width="2"/>
+    <g fill="none" stroke="#ececee" stroke-width="2.5" stroke-linecap="square" stroke-miterlimit="10" transform="scale(5)">
+      <path d="M12.25 8.75V19.5a3.75 3.75 0 0 1-3.75 3.75H7.25"/>
+      <path d="M17.5 23.25V8.75l3.75 7.5L25 8.75v14.5" />
+    </g>
+  </g>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="276" y="128" font-size="54" font-weight="600" letter-spacing="-1.5" fill="#ececee">Juan Diego Mahecha</text>
+    <text x="278" y="176" font-size="25" fill="#ececee">Apps web y videojuegos, <tspan fill="#8b8b92">de la base de datos al último sonido.</tspan></text>
+    <circle cx="285" cy="221" r="5" fill="#3fb950"/>
+    <text x="300" y="229" font-size="19" fill="#8b8b92">Estudiante de Ingeniería de Sistemas y aprendiz SENA ADSO · Abierto a prácticas remotas</text>
+  </g>
+</svg>
