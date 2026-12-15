@@ -8,7 +8,11 @@
   <a href="https://toriikarii.itch.io"><img src="https://img.shields.io/badge/itch.io-toriikarii-0a0a0b?style=for-the-badge&labelColor=1c1c1f&logo=itchdotio&logoColor=white" alt="itch.io"/></a>
   <a href="https://www.linkedin.com/in/juan-mahecha-4b4b80306"><img src="https://img.shields.io/badge/LinkedIn-Juan%20Mahecha-0a0a0b?style=for-the-badge&labelColor=1c1c1f&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:dm901919@gmail.com"><img src="https://img.shields.io/badge/Correo-dm901919%40gmail.com-0a0a0b?style=for-the-badge&labelColor=1c1c1f&logo=gmail&logoColor=white" alt="Correo"/></a>
+  <a href="https://jdmahecha1.github.io/hoja-de-vida-juan-diego-mahecha.pdf"><img src="https://img.shields.io/badge/Hoja%20de%20vida-PDF-0a0a0b?style=for-the-badge&labelColor=1c1c1f&logo=readdotcv&logoColor=white" alt="Hoja de vida en PDF"/></a>
+  <a href="https://jdmahecha1.github.io/cv-juan-diego-mahecha-en.pdf"><img src="https://img.shields.io/badge/CV-English-0a0a0b?style=for-the-badge&labelColor=1c1c1f&logo=readdotcv&logoColor=white" alt="CV in English"/></a>
 </p>
+
+**Lo que busco:** la etapa productiva del SENA con contrato de aprendizaje, en remoto, en un estudio de videojuegos o un equipo de desarrollo web. Disponible desde ya, desde Colombia (UTC−5). Hablo español nativo e inglés intermedio.
 
 ### Tecnologías
 
