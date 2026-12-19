@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/encabezado-claro.svg"/>
-  <img src="assets/encabezado-oscuro.svg" width="100%" alt="Juan Diego Mahecha. Apps web y videojuegos, de la base de datos al último sonido."/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/cabecera-clara.svg"/>
+  <img src="assets/cabecera-oscura.svg" width="100%" alt="Juan Diego Mahecha. Apps web y videojuegos, de la base de datos al último sonido."/>
 </picture>
 
 <p>
