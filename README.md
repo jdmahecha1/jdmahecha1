@@ -12,7 +12,7 @@
   <a href="https://jdmahecha1.github.io/cv-juan-diego-mahecha-en.pdf"><img src="https://img.shields.io/badge/CV-English-0a0a0b?style=for-the-badge&labelColor=1c1c1f&logo=readdotcv&logoColor=white" alt="CV in English"/></a>
 </p>
 
-**Lo que busco:** la etapa productiva del SENA con contrato de aprendizaje, en remoto, en un estudio de videojuegos o un equipo de desarrollo web. Disponible desde ya, desde Colombia (UTC−5). Hablo español nativo e inglés intermedio.
+**Disponible para trabajar en remoto**, desde Colombia (UTC−5), en un estudio de videojuegos o un equipo de desarrollo web. Hablo español nativo e inglés intermedio.
 
 ### Tecnologías
 
